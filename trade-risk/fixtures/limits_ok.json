@@ -1,0 +1,15 @@
+{
+  "max_drawdown_pct": 5,
+  "max_daily_loss_pct": 2,
+  "max_exposure_per_asset_pct": 30,
+  "max_position_size": 100000,
+  "bag1_limit_distance": 100,
+  "bag6_limit_distance": 100,
+  "main_floor": 10000,
+  "stop_loss_required": true,
+  "stale_data_max_minutes": 30,
+  "heartbeat_max_minutes": 30,
+  "state_path": "/opt/trade-station/var/state.json",
+  "output_dir": "/var/lib/trade-risk",
+  "wake_hook": null
+}

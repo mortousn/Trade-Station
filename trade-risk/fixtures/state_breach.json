@@ -1,0 +1,21 @@
+{
+  "heartbeat_ts": "2026-11-30T04:20:00Z",
+  "data_ts": "2026-11-30T04:19:30Z",
+  "account": {
+    "equity": 94000,
+    "peak_equity": 100000,
+    "daily_start_equity": 100000,
+    "main_balance": 45000
+  },
+  "bags": {
+    "bag1": { "margin": 1200, "limit": 5000, "distance_to_limit": 3800 },
+    "bag6": { "margin": 800, "limit": 3000, "distance_to_limit": 2200 }
+  },
+  "positions": [
+    {
+      "asset": "BTC",
+      "notional_usd": 35000,
+      "stop_loss": false
+    }
+  ]
+}
