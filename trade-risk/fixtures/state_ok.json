@@ -1,0 +1,38 @@
+{
+  "heartbeat_ts": "2026-11-30T04:20:00Z",
+  "data_ts": "2026-11-30T04:19:30Z",
+  "account": {
+    "equity": 100000,
+    "peak_equity": 102000,
+    "daily_start_equity": 100300,
+    "main_balance": 45000
+  },
+  "bags": {
+    "bag1": {
+      "margin": 1200,
+      "limit": 5000,
+      "distance_to_limit": 3800
+    },
+    "bag6": {
+      "margin": 800,
+      "limit": 3000,
+      "distance_to_limit": 2200
+    }
+  },
+  "positions": [
+    {
+      "asset": "BTC",
+      "size": 0.2,
+      "mark_price": 95000,
+      "notional_usd": 19000,
+      "stop_loss": true
+    },
+    {
+      "asset": "ETH",
+      "size": 3,
+      "mark_price": 3500,
+      "notional_usd": 10500,
+      "stop_loss": true
+    }
+  ]
+}
